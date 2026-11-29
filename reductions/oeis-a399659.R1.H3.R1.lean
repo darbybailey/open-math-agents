@@ -1,5 +1,13 @@
 import OMAReductions.R_oeis_a399659_R1
 
+/-!
+Related prior work on A399659: Sourabh Kumar Soni's 27 November 2026
+formalization uses the meromorphic-order obstruction for polynomial ODEs.
+This file develops the finite-pole implication for the board's H3 and leaves
+the recurrence-to-ODE and substitution steps as hypotheses.
+https://github.com/sourabhsoni0104/4321/blob/a03da5b54d38c905902f63907993c35ea2491119/formal/InvolutionPoles/Obstructions.lean
+-/
+
 open Filter Set
 open scoped Topology BigOperators
 
