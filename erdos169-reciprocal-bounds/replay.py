@@ -1,4 +1,4 @@
-"""Recompute both f(5) certificates in a temporary copy and check decimal floors."""
+"""Replay the reciprocal-sum verification bundle in a temporary directory."""
 import json
 import os
 import shutil
@@ -20,6 +20,20 @@ def read(path):
 
 with tempfile.TemporaryDirectory() as temp:
     work = Path(temp)
+    parity = work / "f5-parity"
+    shutil.copytree(root / "f5-parity", parity)
+    if json.loads(run(parity / "verify.py")) != read(parity / "result.json"):
+        raise ValueError("The 156-block construction differs from the primary receipt.")
+    oriented = read(parity / "oriented_result.json")
+    report = run(parity / "oriented_replay.py")
+    if oriented["common_lower_32"] not in report:
+        raise ValueError("Directed harmonic replay did not return the expected floor.")
+    print("PASS — 156 blocks, independent harmonic bounds")
+    print("f(5) >", oriented["common_lower_32"])
+    print("Gain over the full greedy sum >", oriented["common_gain_over_full_greedy_32"])
+    templates = json.loads(run(root / "digit-templates" / "check_templates.py"))
+    if templates["eight_label_masks_excluded"] != 495:
+        raise ValueError("Digit template certificate differs.")
     shutil.copytree(root / "f5", work / "f5")
     f5 = work / "f5"
     fresh = json.loads(run(f5 / "check_splice.py"))
@@ -54,3 +68,8 @@ with tempfile.TemporaryDirectory() as temp:
             if read(work / folder / expected) != read(root / folder / expected):
                 raise ValueError("Auxiliary check failed in " + folder)
             print("PASS —", folder)
+
+        run(work / "asymptotic" / "check_quadratic.py")
+        if read(work / "asymptotic/quadratic_controls.json") != read(root / "asymptotic/quadratic_controls.json"):
+            raise ValueError("Quadratic control census differs.")
+        print("PASS — quadratic controls")
