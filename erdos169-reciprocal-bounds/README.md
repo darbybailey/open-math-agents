@@ -2,9 +2,9 @@
 
 Darby Bailey McDonough, with AI assistance · November 29, 2026
 
-Two exact constructions give **f(5) > 7.87231661595905470380730292572720** and **f(7) > 13.49761344113912418802728920803509**. The [new proofs and verification files](bridge/) describe both witnesses. The [asymptotic manuscript](advances/) derives f(k) ≥ c k^2.1366 and gives the condition on W₂(k) under which this implies divergence. The unconditional limit remains open. External review of the manuscript is outstanding.
+Two exact finite constructions give **f(5) > 7.87231683104090173085835014590539** and **f(7) > 13.49762085894934543904430245639572**. The latest release also encloses the least and greatest Fourier peak over every critical six-term coloring and derives a conditional two-harmonic criterion for growing k. The earlier [asymptotic manuscript](advances/) derives f(k) ≥ c k^2.1366. The unconditional limit remains open.
 
-[Download the five-term ZIP](bridge/Erdos169_Free_Leading_Digit.zip) · [Download the seven-term ZIP](bridge/Erdos169_Seven_Term_Oriented_Product.zip) · [Official problem brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Earlier project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
+[Current results, proofs and replay](frontier/) · [Research note PDF](frontier/paper/Erdos169_Research_Note.pdf) · [Standalone ZIP](Erdos169_Finite_and_Fourier.zip) · [Archive checksum](Erdos169_Finite_and_Fourier.zip.sha256) · [Earlier five- and seven-term bounds](bridge/) · [Official problem brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Earlier project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
 
 ## Product-tail extension for f(5)
 

@@ -1,0 +1,21 @@
+{
+  "grid": 524288,
+  "integer_scale": 100000000000000000000,
+  "legal_glue_words": 1776,
+  "retained_grid_points_in_half_period": 7609,
+  "grid_candidate_index": 222759,
+  "grid_candidate_glue_bits": 683,
+  "possible_coarse_centers": [
+    222758,
+    222759,
+    222760
+  ],
+  "maximizing_glue_masks": [
+    683,
+    1706
+  ],
+  "fine_grid": 536870912,
+  "fine_candidate_index": 228105437,
+  "continuous_max_lower": "0.104231412908",
+  "continuous_max_upper": "0.104231412911"
+}

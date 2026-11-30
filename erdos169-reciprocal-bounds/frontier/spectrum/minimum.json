@@ -1,0 +1,21 @@
+{
+  "classified_words": 3552,
+  "glue_masks_in_one_color_orientation": 1776,
+  "unique_glue_mask": 1453,
+  "minimizing_colorings": 2,
+  "probe_grid_denominator": 524288,
+  "probe_numerators": [
+    222756,
+    227292
+  ],
+  "lower_bound_for_every_other_mask": "0.097088799827",
+  "coarse_candidate_cells": [
+    227294,
+    227295,
+    227296
+  ],
+  "fine_candidate_index": 232750003,
+  "fine_grid": 536870912,
+  "minimum_peak_lower": "0.097079407195",
+  "minimum_peak_upper": "0.097079407198"
+}

@@ -1,0 +1,1145 @@
+[
+  {
+    "row": 1,
+    "lower_center": 60,
+    "top_center": 0,
+    "offset": 360186,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 2,
+    "lower_center": 65,
+    "top_center": 0,
+    "offset": 442047,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 3,
+    "lower_center": 70,
+    "top_center": 0,
+    "offset": 357848,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 4,
+    "lower_center": 75,
+    "top_center": 0,
+    "offset": 643190,
+    "quotients": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      20
+    ]
+  },
+  {
+    "row": 5,
+    "lower_center": 45,
+    "top_center": 0,
+    "offset": 41674,
+    "quotients": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      10,
+      14,
+      16,
+      19
+    ]
+  },
+  {
+    "row": 6,
+    "lower_center": 48,
+    "top_center": 0,
+    "offset": 114604,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 7,
+    "lower_center": 52,
+    "top_center": 0,
+    "offset": 156279,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 8,
+    "lower_center": 55,
+    "top_center": 0,
+    "offset": 133954,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 9,
+    "lower_center": 59,
+    "top_center": 0,
+    "offset": 311069,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 10,
+    "lower_center": 63,
+    "top_center": 0,
+    "offset": 409302,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 11,
+    "lower_center": 67,
+    "top_center": 0,
+    "offset": 399948,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 12,
+    "lower_center": 72,
+    "top_center": 0,
+    "offset": 51455,
+    "quotients": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      10,
+      14,
+      16,
+      19
+    ]
+  },
+  {
+    "row": 13,
+    "lower_center": 76,
+    "top_center": 0,
+    "offset": 257275,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 14,
+    "lower_center": 82,
+    "top_center": 0,
+    "offset": 334458,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 15,
+    "lower_center": 87,
+    "top_center": 0,
+    "offset": 264627,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 16,
+    "lower_center": 93,
+    "top_center": 0,
+    "offset": 768152,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 17,
+    "lower_center": 99,
+    "top_center": 0,
+    "offset": 929869,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 18,
+    "lower_center": 61,
+    "top_center": 0,
+    "offset": 392931,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 19,
+    "lower_center": 65,
+    "top_center": 0,
+    "offset": 357848,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 20,
+    "lower_center": 69,
+    "top_center": 0,
+    "offset": 526247,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 21,
+    "lower_center": 73,
+    "top_center": 0,
+    "offset": 334458,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 22,
+    "lower_center": 78,
+    "top_center": 0,
+    "offset": 437369,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 23,
+    "lower_center": 83,
+    "top_center": 0,
+    "offset": 430019,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 24,
+    "lower_center": 88,
+    "top_center": 0,
+    "offset": 929869,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17
+    ]
+  },
+  {
+    "row": 25,
+    "lower_center": 94,
+    "top_center": 0,
+    "offset": 283003,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 26,
+    "lower_center": 99,
+    "top_center": 0,
+    "offset": 485149,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 27,
+    "lower_center": 106,
+    "top_center": 0,
+    "offset": 566007,
+    "quotients": [
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      13,
+      17,
+      19,
+      23
+    ]
+  },
+  {
+    "row": 28,
+    "lower_center": 112,
+    "top_center": 0,
+    "offset": 406325,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 29,
+    "lower_center": 119,
+    "top_center": 0,
+    "offset": 2156655,
+    "quotients": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      10,
+      14,
+      16
+    ]
+  },
+  {
+    "row": 30,
+    "lower_center": 127,
+    "top_center": 0,
+    "offset": 1031443,
+    "quotients": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      10,
+      14,
+      16
+    ]
+  },
+  {
+    "row": 31,
+    "lower_center": 135,
+    "top_center": 0,
+    "offset": 2062887,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 32,
+    "lower_center": 143,
+    "top_center": 0,
+    "offset": 562606,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 33,
+    "lower_center": 152,
+    "top_center": 0,
+    "offset": 937675,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 34,
+    "lower_center": 162,
+    "top_center": 0,
+    "offset": 843909,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 35,
+    "lower_center": 172,
+    "top_center": 0,
+    "offset": 2504934,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 36,
+    "lower_center": 183,
+    "top_center": 0,
+    "offset": 3389029,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 37,
+    "lower_center": 194,
+    "top_center": 0,
+    "offset": 3599529,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 38,
+    "lower_center": 207,
+    "top_center": 0,
+    "offset": 4736222,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 39,
+    "lower_center": 220,
+    "top_center": 0,
+    "offset": 3010131,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 40,
+    "lower_center": 133,
+    "top_center": 0,
+    "offset": 1594049,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 41,
+    "lower_center": 140,
+    "top_center": 0,
+    "offset": 2344190,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 42,
+    "lower_center": 149,
+    "top_center": 0,
+    "offset": 656372,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 43,
+    "lower_center": 158,
+    "top_center": 0,
+    "offset": 723350,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 44,
+    "lower_center": 167,
+    "top_center": 0,
+    "offset": 2504934,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 45,
+    "lower_center": 177,
+    "top_center": 0,
+    "offset": 3683727,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 46,
+    "lower_center": 187,
+    "top_center": 0,
+    "offset": 1031443,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 47,
+    "lower_center": 198,
+    "top_center": 0,
+    "offset": 757796,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 48,
+    "lower_center": 210,
+    "top_center": 0,
+    "offset": 3704777,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 49,
+    "lower_center": 222,
+    "top_center": 0,
+    "offset": 5557167,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 50,
+    "lower_center": 235,
+    "top_center": 0,
+    "offset": 1389292,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 51,
+    "lower_center": 249,
+    "top_center": 0,
+    "offset": 1190822,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 52,
+    "lower_center": 264,
+    "top_center": 0,
+    "offset": 5821793,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 53,
+    "lower_center": 279,
+    "top_center": 0,
+    "offset": 8368828,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 54,
+    "lower_center": 171,
+    "top_center": 0,
+    "offset": 3683727,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 55,
+    "lower_center": 181,
+    "top_center": 0,
+    "offset": 1326142,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 56,
+    "lower_center": 331,
+    "top_center": 0,
+    "offset": 5250987,
+    "quotients": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      10,
+      14,
+      16,
+      19
+    ]
+  },
+  {
+    "row": 57,
+    "lower_center": 351,
+    "top_center": 0,
+    "offset": 11158347,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 58,
+    "lower_center": 372,
+    "top_center": 0,
+    "offset": 1312747,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 59,
+    "lower_center": 224,
+    "top_center": 0,
+    "offset": 2778583,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 60,
+    "lower_center": 417,
+    "top_center": 0,
+    "offset": 5063452,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 61,
+    "lower_center": 441,
+    "top_center": 0,
+    "offset": 18565989,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 62,
+    "lower_center": 264,
+    "top_center": 0,
+    "offset": 2547034,
+    "quotients": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      15,
+      17,
+      21
+    ]
+  },
+  {
+    "row": 63,
+    "lower_center": 278,
+    "top_center": 0,
+    "offset": 5457932,
+    "quotients": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "row": 64,
+    "lower_center": 294,
+    "top_center": 0,
+    "offset": 7641104,
+    "quotients": [
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      13,
+      17,
+      19,
+      23
+    ]
+  }
+]

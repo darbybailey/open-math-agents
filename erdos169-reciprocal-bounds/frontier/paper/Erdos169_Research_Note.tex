@@ -1,0 +1,80 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.91in,top=0.77in,bottom=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype,xcolor,hyperref}
+\definecolor{ink}{HTML}{123D4B}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,pdftitle={Reciprocal sums and critical Fourier peaks for Erdos problem 169},pdfauthor={Darby Bailey McDonough}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 0.8pt}
+\newcommand{\sect}[1]{\par\vspace{4pt}{\large\bfseries\color{ink}#1}\par\vspace{-1pt}}
+\newcommand{\headmark}[1]{{\small\sffamily\bfseries\color{ink} ERD\H OS PROBLEM 169}\hfill{\small\sffamily #1}\par\vspace{3pt}{\color{ink}\hrule}\vspace{9pt}}
+\newcommand{\repo}{https://github.com/darbybailey/open-math-agents/tree/main/erdos169-reciprocal-bounds/frontier}
+\newcommand{\ee}{\mathrm{e}}
+\begin{document}
+\headmark{Research note}
+{\LARGE\bfseries Reciprocal sums and critical Fourier peaks}\par
+{\large Darby Bailey McDonough}\par
+{\small With AI assistance\hfill November 29, 2026}\par\vspace{4pt}
+
+Let $f(k)$ be the supremum of $\sum_{n\in A}1/n$ over sets $A$ of positive integers containing no nonconstant $k$-term arithmetic progression. Write $W_2(k)$ for the least interval length that forces such a progression in one class of every two-coloring. Erd\H os asks whether $f(k)/\log W_2(k)\to\infty$ [1]. The question remains open.
+
+\sect{Two finite constructions}
+The accompanying certificates give the strict lower bounds
+\[
+\begin{aligned}
+f(5)&>7.87231683104090173085835014590539,\\[-1pt]
+f(7)&>13.49762085894934543904430245639572.
+\end{aligned}
+\]
+Both constructions extend a greedy digit prefix by separated blocks. Inside each block, an integer encodes a vector of digits $z$. The digit restrictions ensure that a scalar progression lifts to an affine vector sequence $u+tv$. The construction keeps vectors according to their squared distance from an integer center $a$. Along the sequence this distance is
+\[
+ \|u-a+tv\|^2=\|u-a\|^2+2t(u-a)\!\cdot\!v+t^2\|v\|^2.
+\]
+Changing $a$ can increase the reciprocal mass admitted by a block. The coefficient of $t^2$ stays positive for every nonzero step $v$. Finite residue and quotient tests use this fact to exclude the forbidden progressions. For $k=5$ the new centers replace the first 64 of 156 blocks. For $k=7$ the construction uses 150 blocks after a 92-digit base-seven prefix. The verification files give the chosen centers, the interval separation checks and the arithmetic for the displayed endpoints [3].
+
+\sect{All critical colorings at six terms}
+Kouril and Paul classified the 3,552 two-colorings of length $1{,}131=W_2(6)-1$ that avoid a monochromatic six-term progression [2]. For a sign word $c$ of this length, define its peak over real frequencies by
+\[
+ P(c)=\frac{1}{1131}\max_{\theta\in\mathbb R}\left|\sum_{n=1}^{1131}c(n)\exp(2\pi i n\theta)\right|.
+\]
+The extremal values lie in the following intervals [3].
+\begin{center}\begin{tabular}{@{}lll@{}}\toprule
+Extremum & Certified enclosure & Attaining colorings\\ \midrule
+Minimum & $[0.097079407195,\ 0.097079407198]$ & 2\\
+Maximum & $[0.104231412908,\ 0.104231412911]$ & 4\\ \bottomrule
+\end{tabular}\end{center}
+Fixing the color orientation leaves 1,776 admissible masks. Two frequency probes exclude every competing mask for the minimum. Directed arithmetic on finer grids and a bound between grid points control the peak over every real frequency.
+
+\newpage
+\headmark{Fourier criterion and verification}
+\sect{The first and third harmonics}
+For each $k$, choose a critical sign coloring $c$ on $N=W_2(k)-1$ sites and a real frequency $\alpha$. With $e(x)=\exp(2\pi i x)$, put
+\[
+ L=\left|N^{-1}\sum_{n=1}^N c(n)e(\alpha n)\right|,\qquad
+ T=\left|N^{-1}\sum_{n=1}^N c(n)e(3\alpha n)\right|.
+\]
+Suppose along a sequence $k\to\infty$ that $L\to\ell>0$ and $\limsup T/L\le r$ for some $0\le r\le1/3$. Let $s$ be the unique root in $[\sin(7\pi/18),1]$ of
+\[
+ 8s^3-(6+6r)s+3r-1=0.
+\]
+If the empirical phases become uniform on the circle, let $h$ be a limiting signed phase density relative to uniform probability measure. Its essential supremum satisfies
+\[
+ \|h\|_\infty\ \ge\ \frac{\pi\ell}{2(2s-1)}.
+\]
+This bound is sharp among bounded real phase profiles subject to the two harmonic constraints. After the first harmonic is aligned, a multiple of $\operatorname{sgn}(\cos u+\lambda\cos 3u)$ attains equality for feasible $\ell$, with $\lambda=1/(4s^2-1)$. Whether critical colorings realize the extremal profiles remains open [3].
+
+Using the project's earlier arithmetic transfer from biased progressions [4], the uniform and nonuniform phase cases together give the sufficient condition
+\[
+ \limsup T/L\le r,\qquad \liminf L\ge\frac{6(2s-1)}{5\pi}
+ \quad\Longrightarrow\quad \liminf\frac{f(k)}{\log W_2(k)}\ge2.
+\]
+The threshold is approximately $0.3359004194$ at $r=0$ and $0.3819718634$ at $r=1/3$. The implication concerns sequences of growing progression length. The six-term computation is an exact finite comparison.
+
+\sect{Scope of the formal verification}
+For an earlier refined five-term inner construction, the Lean proof expresses the number of eligible vectors before the residue filter as a sum of coefficients of $P_{\rm low}^{\,d-1}P_{\rm top}$. It proves a cardinality lower bound with suitable shifts for the 156 rows. The newer translated-center harmonic bounds on page 1 use separate exact-arithmetic programs. The repository supplies proofs, inputs and replay commands [3].
+
+\sect{Sources and verification files}
+{\small
+[1]\quad \href{https://www.erdosproblems.com/169}{Erd\H os Problem \#169}, statement and references.\par
+[2]\quad M. Kouril and J. L. Paul, \href{https://doi.org/10.1080/10586458.2008.10129025}{The van der Waerden Number $W(2,6)$ Is 1132}, \emph{Experimental Mathematics} 17 (2008), section 10.\par
+[3]\quad D. Bailey McDonough, \href{\repo}{Erd\H os 169 proofs, certificates and replay files}.\par
+[4]\quad D. Bailey McDonough, \href{https://github.com/darbybailey/open-math-agents/blob/8be3c7aee4c8d2ca4f6a26b2488f991016a7c6ec/erdos169-reciprocal-bounds/advances/asymptotic/Spectral_rigidity.md}{Spectral rigidity}, section 1, earlier project manuscript.\par}
+\end{document}

@@ -1,5 +1,7 @@
 # Erdős 169: Five- and seven-term constructions and a test for the asymptotic question
 
+This page records the earlier five- and seven-term constructions and their formalization status at the time of release. The [current results and verification package](../frontier/) include stronger finite bounds and the [later Lean polynomial-count theorem](../frontier/formal/).
+
 Darby Bailey McDonough, with AI assistance.
 
 Two finite constructions give the following strict lower bounds. Each downloadable archive contains its mathematical argument, input and exact-arithmetic verifier.
