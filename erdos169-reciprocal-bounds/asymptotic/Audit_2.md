@@ -1,0 +1,28 @@
+# Independent check of the golden-ratio bootstrap
+
+Let a=(√5−1)/2 and β=1+a. The manuscript in Golden_bootstrap.md gives a valid strong induction for the asserted lower bound f(k)≫k^β. The following are the points checked most closely.
+
+* In section A, if E t^(−a)+√(E L/t^β)<1, then L<t^β/E and d≤1+t^a/E. Thus log(2d)=O(log t) uniformly in E≥1. The prime chosen by Bertrand has log b≤L/d+O(log t), including when t⁴ controls the choice. For d=max(1,⌊√(L/(E t^(1−a)))⌋), both d E t^(−a) and L/(d t) are O(E t^(−a)+√(E L/t^β)); the simple d=1 case covers when the unfloored value is <2. The bounded values of t can be covered by an absolute constant. The p-adic digit numbered r is floor(A/p^r)+(B/p^r)j+(C/p^r)j² mod p. Lower digits are constant and C is a positive ordinary integer less than p^h. The polynomial is genuinely nonconstant mod the odd p. All powers used in this step are unrelated to the induction radix and need no extra coprimality.
+* In section B, take m≥K. When δ<1/16 and K large, R=⌈1/δ⌉≤1+K^a<K/4. Dirichlet reduction gives e=qd−A m with |e|≤m/R and q≤R. If e=0 the order of d divides q<K, contrary to hypothesis. This argument works for composite m and nonunit d. Removing the end seam makes consecutive q-spaced representatives differ by e as ordinary integers. After reversal take e<0. The first q-point ideal grid has a point in [1/q,2/q]; its downward displacement is <1/q, giving an index j<q in [0,3/q] (q=2,3 are immediate). Starting at this index, q⌊K/q⌋≤K ensures the claimed decreasing subsequence fits the available indices. The dyadic floor ⌊K/(2S)⌋ is comparable to K/S as R≤K/4. The fractional length of the localized band is O(1/S), including the one-cell rounding since S<m. Both series are summable with constants depending only on the two fixed numerical exponents.
+* In section C, for each possible q≥2 some p|q makes e a unit modulo m_p. The order of e in the product P is therefore at least m_p≥K. This is exactly the order hypothesis of section B. The small-band cost is O(k^(−a)), and the second large-band term scales as k^(−β/2)S^(β/2−1/2)=k^(−β/2)S^(a/2). At the upper scale S=k^a its exponent is −(β−a²)/2=−a. The geometric sum of the first term gains the factor k^(−(1−a)²). All constants can be taken independently of E. Thus the E term gains a vanishing factor and the √E term is absorbed by a sufficiently large absolute E. Every recursive parameter invoked to prove U(k) is strictly less than k. Void small-parameter assertions are covered by deleting the whole set.
+* In section D the average translation has |A|H_m/(2m−1) since each of the positive targets has exactly |A| preimages in the shift range. The exponent of the reciprocal bound is β. The assumptions do not bound the actual growth of W₂(k) from above or decide the ratio unconditionally.
+
+## Stronger comparison at the critical scale
+
+The preceding argument additionally gives, for absolute constants c,C>0 and all sufficiently large k,
+
+**f(k) ≥ (1−C k^(−a)) log W₂(k) + c k^β.**
+
+To justify the critical radix, set q=W₂(k)−1, Q=⌊k^a⌋, and choose b≡1 mod Q! between q(1+2/Q) and q(1+4/Q). Such a choice is possible since log(Q!)=O(k^a log k)=o(k) and elementary random two-coloring gives q≥exp(c₀ k). Section C applies to this composite b without changing B or the inductive hypothesis: every nonzero step of ℤ/b has order greater than Q, ruling out e=0, and for any prime p dividing a denominator ≤Q, b is a unit mod p. These are the only places section C needs primality of its target radix. Its recursive calls concern smaller t on arbitrary circles via B, so this extension does not strengthen the induction premise.
+
+Let T⊂[0,b) be the resulting unwrapping set of density ≥1−E k^(−a). Each modular k-progression in any cyclic translate T+s has a step with an integer representative |δ|≤(b−1)/(k−1). This follows by undoing the shift and using the affine ordinary lift there. Within [0,q) all representatives of consecutive differences must then equal δ, as b−q>(b−1)/(k−1). Take ⌊q/2⌋ members of one color from a critical binary coloring. Intersect with a random cyclic translate of T. A choice leaves a cyclically k-free alphabet of density ρ in ℤ/b with 1/2−O(k^(−a))≤ρ≤1/2. At the first varying digit its consecutive powers are cyclically k-free. For t in (b^(j−1),b^j], cyclic-window averaging gives r_k(⌊t⌋)≥⌊t⌋ h(t), where h(t)=ρ^j≤1/2.
+
+Independently use (1) of the source manuscript with m=⌊exp(ηk^β)⌋ and sufficiently small fixed η>0. For large k one may enforce r_k(n)/n≥3/4 for *all* n≤m by applying (1) individually, since its deficit bound is increasing in n. Thus on 1<t≤m the density profile can be increased by at least 1/4 over h. Integrate this profile against dt/t. Replacing t by its floor costs at most one in the density integral. Its lower bound is (log b)ρ/(1−ρ) + (log m)/4 − 1. Now the existing project's guarded comparison f(k)≥(1−20/k)∫₁^∞r_k(⌊t⌋)dt/t² gives the advertised result.
+
+For the grid construction criterion, use the same random cyclic translate independently in each coordinate, as in the localized estimate in the proof. For all d≥1 the same proof yields
+
+**τₖᵈ αₖ,ᵈ ≤ rₖ(qᵈ)/qᵈ ≤ αₖ,ᵈ, where τₖ ≥ 1−O(k^(−a)).**
+
+In particular the two densities agree with relative o(1) uniformly through d=o(k^a). A divergent unweighted sum of the α through d≤c k^a, for any fixed c>0, suffices. Its divergence is unproved.
+
+The conditional implication log W₂(k)=o(k^β) ⇒ f(k)/log W₂(k)→∞ follows from the absolute bound itself. The stronger additive comparison is also unconditional. These are manuscript results without a claim of Lean verification or novelty.
