@@ -1,0 +1,39 @@
+{
+  "quadratic_prime_split": {
+    "small_prime": 128117,
+    "coprime_to_multiplier": 3768
+  },
+  "higher_denominator_controls": {
+    "4": 4096,
+    "8": 4096
+  },
+  "primitive_derivative": {
+    "2": {
+      "traces": 112,
+      "chose_later_derivative": 20
+    },
+    "4": {
+      "traces": 3040,
+      "chose_later_derivative": 598
+    },
+    "8": {
+      "traces": 698,
+      "chose_later_derivative": 165
+    }
+  },
+  "exponents": {
+    "degree_chain": [
+      128,
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "rigorous_exponent_lower_rational": "4296652935343782851/2170000000000000000",
+    "strict_decimal_floor": "1.98002",
+    "claimed_rational": "99/50"
+  }
+}

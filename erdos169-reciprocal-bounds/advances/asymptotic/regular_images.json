@@ -1,0 +1,20 @@
+{
+  "local_images": {
+    "maximum_test_modulus": 64,
+    "primitive_quadratics": 74183,
+    "parity_controls": 101274,
+    "regular_outputs_confirmed": 1271042,
+    "largest_observed_circular_spacing": 48,
+    "example_modulus_and_coefficients": [
+      60,
+      58,
+      59
+    ]
+  },
+  "scale_check": {
+    "quadratic_deficit_exponent": "333333/1000000",
+    "gap_epsilon": "1/100",
+    "deletion_slack": "991/10000",
+    "period_and_seam_slack": "1/1000000"
+  }
+}

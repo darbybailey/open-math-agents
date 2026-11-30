@@ -2,9 +2,9 @@
 
 Darby Bailey McDonough, with AI assistance · November 29, 2026
 
-The certified five-term bound is **f(5) > 7.87231453950053493943730358777043**. It comes from extending a 156-block construction by 65,535 translated copies. Erdős 169’s asymptotic question remains open.
+The current verified five-term bound is **f(5) > 7.87231469526672607132499916282522**. The [updated construction and numerical receipt](advances/f5/) use finer counts in the 156-block witness and an outer product with 64 digits. The accompanying [asymptotic manuscript](advances/) derives f(k) ≥ c k^2.1366 and gives the exact growth condition on W₂(k) needed for this estimate to imply divergence. External review of the manuscript is outstanding.
 
-[Download the product-tail ZIP](Erdos169_Product_Tail.zip) · [Read the official Left to Solve brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Read project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
+[Download the refined five-term ZIP](advances/F5_Refined_Product_Tail.zip) · [Official problem brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Earlier project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
 
 ## Product-tail extension for f(5)
 

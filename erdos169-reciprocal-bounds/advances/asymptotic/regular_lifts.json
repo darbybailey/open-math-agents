@@ -1,0 +1,7 @@
+{
+  "max_modulus": 72,
+  "primitive_polynomials": 105215,
+  "regular_masks": 143250,
+  "sufficient_residues": 1921574,
+  "dyadic_masks": 84058
+}

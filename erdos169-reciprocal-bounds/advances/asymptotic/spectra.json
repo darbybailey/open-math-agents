@@ -1,0 +1,35 @@
+{
+  "3": {
+    "length": 8,
+    "words_up_to_global_sign": 3,
+    "min_U2_fourth": "23/43",
+    "max_U2_fourth": "23/43"
+  },
+  "4": {
+    "length": 34,
+    "words_up_to_global_sign": 14,
+    "min_U2_fourth": "1171/13107",
+    "max_U2_fourth": "513/4369"
+  },
+  "5": {
+    "length": 177,
+    "selected_words": 1,
+    "U2_fourth": "189865/3696881"
+  },
+  "6": {
+    "length": 1131,
+    "words_up_to_global_sign": 1776,
+    "min_U2_fourth": "8570291/964487771",
+    "max_U2_fourth": "8950451/964487771",
+    "bridge_abs_counts": {
+      "1": 784,
+      "3": 588,
+      "5": 302,
+      "7": 90,
+      "9": 12
+    },
+    "peak_grid_denominator": 226,
+    "worst_grid_peak_lower_scaled_1e12": 94873084109,
+    "best_grid_peak_lower_scaled_1e12": 101946470492
+  }
+}
