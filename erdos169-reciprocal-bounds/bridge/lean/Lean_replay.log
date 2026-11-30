@@ -1,0 +1,23 @@
+'Erdos169ProductTail.exact_payment' does not depend on any axioms
+'GreedyFive.shifted_free' depends on axioms: [propext, Quot.sound]
+'Erdos169ProductTail.product_floor_le_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169ProductTail.positive_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169ProductTail.added_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169ProductTail.five_numerical_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.geometric_receipt' does not depend on any axioms
+'Erdos169OriginalBlocks.row_position' depends on axioms: [propext, Quot.sound]
+'Erdos169OriginalBlocks.originalFiber_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.original_head_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.three_input_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.all_outer_checks' does not depend on any axioms
+'Erdos169OriginalBlocks.one_old_impossible' depends on axioms: [propext, Quot.sound]
+'Erdos169OriginalBlocks.four_old_impossible' depends on axioms: [propext, Quot.sound]
+'Erdos169OriginalBlocks.middle_receipt' depends on axioms: [propext]
+'Erdos169OriginalBlocks.two_old_impossible' depends on axioms: [propext, Quot.sound]
+'Erdos169OriginalBlocks.three_old_impossible' depends on axioms: [propext, Quot.sound]
+'Erdos169OriginalBlocks.head_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.coverage_receipt' depends on axioms: [propext]
+'Erdos169OriginalBlocks.prior_covered' depends on axioms: [propext, Quot.sound]
+'Erdos169OriginalBlocks.join_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.originalFiber_free_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169OriginalBlocks.rowwise_numerical_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

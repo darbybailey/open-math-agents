@@ -1,0 +1,42 @@
+[
+  {
+    "k": 3,
+    "n": 8,
+    "witness_size": 26,
+    "color": "11001100",
+    "all_box_sizes": {
+      "00": 7,
+      "01": 8,
+      "10": 6,
+      "11": 5
+    },
+    "oriented_box_pair": [
+      "01",
+      "10"
+    ],
+    "cube_eta": "5/48",
+    "box_density_product": "3/16",
+    "ordered_surrogate_paths_first_k_minus_one_then_opposite": 216,
+    "ordered_arithmetic_paths_in_whole_witness": 0
+  },
+  {
+    "k": 4,
+    "n": 34,
+    "witness_size": 406,
+    "color": "1101110001011011100010010111000100",
+    "all_box_sizes": {
+      "00": 99,
+      "01": 91,
+      "10": 117,
+      "11": 99
+    },
+    "oriented_box_pair": [
+      "01",
+      "10"
+    ],
+    "cube_eta": "39/578",
+    "box_density_product": "10647/83521",
+    "ordered_surrogate_paths_first_k_minus_one_then_opposite": 47189142,
+    "ordered_arithmetic_paths_in_whole_witness": 0
+  }
+]

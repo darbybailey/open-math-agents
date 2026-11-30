@@ -1,0 +1,6 @@
+'Erdos169Residues.rules_checked' does not depend on any axioms
+'Erdos169Residues.single_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169Residues.shifted_mixed_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169Residues.masks_checked' depends on axioms: [propext, Quot.sound]
+'Erdos169Residues.witness_row_forbids_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169Residues.accepted_vector_progression_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

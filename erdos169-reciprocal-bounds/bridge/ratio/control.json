@@ -1,0 +1,100 @@
+{
+  "controls": [
+    {
+      "k": 16,
+      "N": 512,
+      "sampled_word_counter": 0,
+      "mono_AP_counts_in_draws": [
+        0
+      ],
+      "U2_fourth": "65829/11184832",
+      "U3_eighth": "16752241/1431666688",
+      "restrictions": [
+        {
+          "length": 16,
+          "progressions": 8483,
+          "max_abs_sum": 14,
+          "mean_squared_bias": "34613/542912"
+        },
+        {
+          "length": 32,
+          "progressions": 3976,
+          "max_abs_sum": 16,
+          "mean_squared_bias": "16713/508928"
+        },
+        {
+          "length": 64,
+          "progressions": 1828,
+          "max_abs_sum": 28,
+          "mean_squared_bias": "29043/1871872"
+        },
+        {
+          "length": 128,
+          "progressions": 778,
+          "max_abs_sum": 26,
+          "mean_squared_bias": "26647/3186688"
+        },
+        {
+          "length": 256,
+          "progressions": 259,
+          "max_abs_sum": 34,
+          "mean_squared_bias": "21193/4243456"
+        },
+        {
+          "length": 512,
+          "progressions": 1,
+          "max_abs_sum": 18,
+          "mean_squared_bias": "81/65536"
+        }
+      ]
+    },
+    {
+      "k": 19,
+      "N": 4096,
+      "sampled_word_counter": 0,
+      "mono_AP_counts_in_draws": [
+        0
+      ],
+      "U2_fourth": "2070339/2863311616",
+      "U3_eighth": "1073686317/733007839232",
+      "restrictions": [
+        {
+          "length": 19,
+          "progressions": 463988,
+          "max_abs_sum": 17,
+          "mean_squared_bias": "2170223/41874917"
+        },
+        {
+          "length": 32,
+          "progressions": 268554,
+          "max_abs_sum": 26,
+          "mean_squared_bias": "1055165/34374912"
+        },
+        {
+          "length": 64,
+          "progressions": 131105,
+          "max_abs_sum": 36,
+          "mean_squared_bias": "202289/13425152"
+        },
+        {
+          "length": 128,
+          "progressions": 64016,
+          "max_abs_sum": 42,
+          "mean_squared_bias": "473291/65552384"
+        },
+        {
+          "length": 256,
+          "progressions": 30856,
+          "max_abs_sum": 54,
+          "mean_squared_bias": "1530535/505544704"
+        },
+        {
+          "length": 512,
+          "progressions": 14372,
+          "max_abs_sum": 58,
+          "mean_squared_bias": "265275/235470848"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "triples": 192,
+    "width": 60,
+    "incompatible_pairs": 2667,
+    "longest_chain": 8
+  },
+  "extended_model": {
+    "triples": 212,
+    "width": 62,
+    "incompatible_pairs": 3766,
+    "longest_chain": 8
+  },
+  "integer_interval": {
+    "triples": 380,
+    "width": 380,
+    "incompatible_pairs": 0,
+    "longest_chain": 1
+  }
+}

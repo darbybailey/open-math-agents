@@ -1,8 +1,8 @@
 # Open Math Agents
 
-**Darby Bailey McDonough’s work on Erdős Problem 169.** Two exact computations give **f(5) > 7.87231469526672607132499916282522**. A research manuscript derives **f(k) ≥ c k^2.1366** for sufficiently large k. The asymptotic question about f(k)/log W₂(k) remains open.
+**Darby Bailey McDonough’s work on Erdős Problem 169.** Exact finite constructions give **f(5) > 7.87231661595905470380730292572720** and **f(7) > 13.49761344113912418802728920803509**. A research manuscript derives **f(k) ≥ c k^2.1366** for sufficiently large k. The asymptotic question about f(k)/log W₂(k) remains open.
 
-[Research and verification files](erdos169-reciprocal-bounds/advances/) · [Download the five-term witness](erdos169-reciprocal-bounds/advances/F5_Refined_Product_Tail.zip) · [Previous 65,535-copy result](erdos169-reciprocal-bounds/README.md#product-tail-extension-for-f5) · [Lean lower bounds](erdos169-effective-lower-bounds/)
+[Results and verification files](erdos169-reciprocal-bounds/bridge/) · [Five-term ZIP](erdos169-reciprocal-bounds/bridge/Erdos169_Free_Leading_Digit.zip) · [Seven-term ZIP](erdos169-reciprocal-bounds/bridge/Erdos169_Seven_Term_Oriented_Product.zip) · [Previous 65,535-copy result](erdos169-reciprocal-bounds/README.md#product-tail-extension-for-f5) · [Lean lower bounds](erdos169-effective-lower-bounds/)
 
 **[lefttosolve.com](https://lefttosolve.com)**: every open math problem we could state exactly, as a Lean 4
 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.

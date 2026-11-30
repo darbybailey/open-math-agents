@@ -1,0 +1,9 @@
+{
+  "grid_lower": 406,
+  "tested_progressions": 73920,
+  "maximum_line_size": 20,
+  "line_types": 51,
+  "weighted_total": 618895442,
+  "scale": 1000000,
+  "grid_upper": 618
+}

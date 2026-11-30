@@ -1,0 +1,15 @@
+{
+  "scalar_vertices": 40,
+  "scalar_supports": 192,
+  "balanced_colors_mod_swapping": 1,
+  "colors_mod_swapping": 1,
+  "scalar_search_nodes": 15,
+  "extended_vertices": 41,
+  "extended_supports": 212,
+  "extended_2colorings": 0,
+  "extended_search_nodes": 9,
+  "all_paths_strictly_monotone": true,
+  "maximum_pair_multiplicity": 1,
+  "affine_rank_mod_1009": 39,
+  "rational_affine_labeling_dimension": 1
+}

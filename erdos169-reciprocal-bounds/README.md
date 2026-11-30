@@ -2,9 +2,9 @@
 
 Darby Bailey McDonough, with AI assistance · November 29, 2026
 
-The current verified five-term bound is **f(5) > 7.87231469526672607132499916282522**. The [updated construction and numerical receipt](advances/f5/) use finer counts in the 156-block witness and an outer product with 64 digits. The accompanying [asymptotic manuscript](advances/) derives f(k) ≥ c k^2.1366 and gives the exact growth condition on W₂(k) needed for this estimate to imply divergence. External review of the manuscript is outstanding.
+Two exact constructions give **f(5) > 7.87231661595905470380730292572720** and **f(7) > 13.49761344113912418802728920803509**. The [new proofs and verification files](bridge/) describe both witnesses. The [asymptotic manuscript](advances/) derives f(k) ≥ c k^2.1366 and gives the condition on W₂(k) under which this implies divergence. The unconditional limit remains open. External review of the manuscript is outstanding.
 
-[Download the refined five-term ZIP](advances/F5_Refined_Product_Tail.zip) · [Official problem brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Earlier project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
+[Download the five-term ZIP](bridge/Erdos169_Free_Leading_Digit.zip) · [Download the seven-term ZIP](bridge/Erdos169_Seven_Term_Oriented_Product.zip) · [Official problem brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Earlier project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
 
 ## Product-tail extension for f(5)
 
