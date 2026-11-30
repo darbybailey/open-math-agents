@@ -6,6 +6,18 @@ A finite set of positive integers containing no five-term arithmetic progression
 
 [Research note (PDF)](Erdos169_Research_Note.pdf) · [Download the complete verification bundle](Erdos169_Proofs.zip) · [Earlier Lean result](../erdos169-effective-lower-bounds/)
 
+## Product-tail extension for f(5)
+
+The product-tail construction gives **f(5) > 7.87231453950053493943730358777043** using the common oriented lower bound above. The zero-index fiber maximizes harmonic mass. Each of the 65,535 translated fibers may instead maximize cardinality in each of the same 156 block intervals. This separate optimization is valid because the outer indices force any five-term progression to stay within a single fiber. The proof is in the [checker](verify_169_product_tail.py).
+
+[Download the standalone product-tail package](Erdos169_Product_Tail.zip), extract it, and run these commands from its root with ordinary Python 3:
+
+    python3 f5-parity/verify.py
+    python3 f5-parity/oriented_replay.py
+    python3 verify_169_product_tail.py f5-parity
+
+The last command reads the oriented receipt and checks the additional gain by exact integer arithmetic. Archive SHA-256: `00a5a1cbe435e15937786a4f4b8e511525c6a18821ede37e78afbc8191c8cc19`.
+
 ## Replay
 
 Extract the ZIP and run the following command in its root directory. It requires ordinary Python 3 with assertions enabled and uses only the standard library.
