@@ -1,0 +1,167 @@
+{
+  "circle_censuses": [
+    {
+      "radix": 17,
+      "length": 9,
+      "total_traces": 4913,
+      "wrapped": 4838,
+      "distinct_wrapped_supports": 2078,
+      "kept": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "unwrapped_in_kept": {
+        "constant": 8
+      }
+    },
+    {
+      "radix": 23,
+      "length": 13,
+      "total_traces": 12167,
+      "wrapped": 12114,
+      "distinct_wrapped_supports": 4884,
+      "kept": [
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "unwrapped_in_kept": {
+        "constant": 12
+      }
+    },
+    {
+      "radix": 31,
+      "length": 17,
+      "total_traces": 29791,
+      "wrapped": 29730,
+      "distinct_wrapped_supports": 12664,
+      "kept": [
+        6,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30
+      ],
+      "unwrapped_in_kept": {
+        "constant": 18
+      }
+    },
+    {
+      "radix": 43,
+      "length": 23,
+      "total_traces": 79507,
+      "wrapped": 79422,
+      "distinct_wrapped_supports": 35368,
+      "kept": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        29,
+        30,
+        31,
+        32,
+        35,
+        36,
+        39
+      ],
+      "unwrapped_in_kept": {
+        "constant": 28
+      }
+    },
+    {
+      "radix": 61,
+      "length": 11,
+      "total_traces": 226981,
+      "wrapped": 225250,
+      "distinct_wrapped_supports": 110760,
+      "kept": [
+        7,
+        12,
+        18,
+        21,
+        23,
+        24,
+        26,
+        27,
+        29,
+        30,
+        32,
+        33,
+        34,
+        36,
+        39,
+        41,
+        42,
+        44,
+        45,
+        46,
+        51,
+        56,
+        57
+      ],
+      "unwrapped_in_kept": {
+        "constant": 23,
+        "quadratic": 12
+      }
+    }
+  ],
+  "localization": {
+    "local_polynomials": 650,
+    "surviving_subsequence_checks": 1060,
+    "genuinely_wrapped": 1029,
+    "binary_linear_valuation_two": 54
+  },
+  "three_band_grid": {
+    "grid_spacing": "1/100000",
+    "checked": 7001,
+    "up_to_inclusive": "63517/100000",
+    "next_infeasible": "31759/50000",
+    "root_polynomial": "7*a^2+5*a-6"
+  }
+}

@@ -1,0 +1,1 @@
+'GreedyFive.shifted_free' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,9 @@
 # Open Math Agents
 
+**Darby Bailey McDonough’s work on Erdős Problem 169.** A finite set containing no nonconstant five-term arithmetic progression has reciprocal sum greater than **7.87231453950053493943730358777043**. The construction extends a 156-block set by 65,535 translated copies. The asymptotic question remains open.
+
+[Construction and verification commands](erdos169-reciprocal-bounds/README.md#product-tail-extension-for-f5) · [Product-tail verification ZIP](erdos169-reciprocal-bounds/Erdos169_Product_Tail.zip) · [Earlier Lean bounds](erdos169-effective-lower-bounds/) · [Left to Solve project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
+
 **[lefttosolve.com](https://lefttosolve.com)**: every open math problem we could state exactly, as a Lean 4
 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.
 
