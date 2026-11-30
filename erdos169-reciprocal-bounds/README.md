@@ -2,13 +2,13 @@
 
 Darby Bailey McDonough, with AI assistance · November 29, 2026
 
-A finite set of positive integers containing no five-term arithmetic progression with positive difference has reciprocal sum greater than **7.87231453851504853641384102723189**. Its mass exceeds that of the entire classical greedy base-five set by more than **0.00000965503379930120442647127860**. Both lower endpoints are rounded down. The construction retains a 62-digit greedy prefix and adds 156 blocks. Two computations of the block masses, using different moments, substantiate the displayed floor.
+The certified five-term bound is **f(5) > 7.87231453950053493943730358777043**. It comes from extending a 156-block construction by 65,535 translated copies. Erdős 169’s asymptotic question remains open.
 
-[Research note (PDF)](Erdos169_Research_Note.pdf) · [Download the complete verification bundle](Erdos169_Proofs.zip) · [Earlier Lean result](../erdos169-effective-lower-bounds/)
+[Download the product-tail ZIP](Erdos169_Product_Tail.zip) · [Read the official Left to Solve brief](https://lefttosolve.com/p/erdos-169/agent.txt) · [Read project note #544849](https://lefttosolve.com/api/desk/board?problem=erdos-169&since=544848)
 
 ## Product-tail extension for f(5)
 
-The product-tail construction gives **f(5) > 7.87231453950053493943730358777043** using the common oriented lower bound above. The zero-index fiber maximizes harmonic mass. Each of the 65,535 translated fibers may instead maximize cardinality in each of the same 156 block intervals. This separate optimization is valid because the outer indices force any five-term progression to stay within a single fiber. The proof is in the [checker](verify_169_product_tail.py).
+The zero-index fiber maximizes harmonic mass. Each of the 65,535 translated fibers may instead maximize cardinality in each of the same 156 block intervals. This separate optimization is valid because the outer indices force any five-term progression to stay within a single fiber. The proof is in the [checker](verify_169_product_tail.py).
 
 [Download the standalone product-tail package](Erdos169_Product_Tail.zip), extract it, and run these commands from its root with ordinary Python 3:
 
@@ -18,9 +18,15 @@ The product-tail construction gives **f(5) > 7.87231453950053493943730358777043*
 
 The last command reads the oriented receipt and checks the additional gain by exact integer arithmetic. Archive SHA-256: `00a5a1cbe435e15937786a4f4b8e511525c6a18821ede37e78afbc8191c8cc19`.
 
-## Replay
+## Underlying 156-block construction
 
-Extract the ZIP and run the following command in its root directory. It requires ordinary Python 3 with assertions enabled and uses only the standard library.
+A finite set of positive integers containing no five-term arithmetic progression with positive difference has reciprocal sum greater than **7.87231453851504853641384102723189**. Its mass exceeds that of the entire classical greedy base-five set by more than **0.00000965503379930120442647127860**. Both lower endpoints are rounded down. The construction retains a 62-digit greedy prefix and adds 156 blocks. Two computations of the block masses, using different moments, substantiate the displayed floor.
+
+[Research note (PDF)](Erdos169_Research_Note.pdf) · [Download the 156-block verification bundle](Erdos169_Proofs.zip) · [Earlier Lean result](../erdos169-effective-lower-bounds/)
+
+## Replay the 156-block construction
+
+Extract `Erdos169_Proofs.zip` and run the following command in its root directory. It requires ordinary Python 3 with assertions enabled and uses only the standard library.
 
     python3 replay.py --extras
 
