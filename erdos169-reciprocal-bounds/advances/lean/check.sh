@@ -12,3 +12,4 @@ export LEAN_PATH="$build:${LEAN_PATH:-}"
 "$LEAN" -o TailArithmetic.olean TailArithmetic.lean
 "$LEAN" -o GreedyFive.olean GreedyFive.lean
 "$LEAN" -o ProductTail.olean ProductTail.lean
+"$LEAN" FiveTail.lean

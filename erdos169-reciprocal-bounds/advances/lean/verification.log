@@ -1,0 +1,11 @@
+OMAStatements/S_erdos_169
+GreedyFive
+'GreedyFive.shifted_free' depends on axioms: [propext, Quot.sound]
+TailArithmetic
+'Erdos169ProductTail.exact_payment' does not depend on any axioms
+ProductTail
+'Erdos169ProductTail.product_floor_le_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveTail
+'Erdos169ProductTail.positive_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169ProductTail.added_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos169ProductTail.five_numerical_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
