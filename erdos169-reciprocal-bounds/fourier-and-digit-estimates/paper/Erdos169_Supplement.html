@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Finite reciprocal sums and harmonic criteria</title>
+<meta name="author" content="Darby Bailey McDonough">
+<style>
+@page {size:letter;margin:0.72in 0.86in 0.65in}
+* {box-sizing:border-box}
+body {max-width:7in;margin:0 auto;color:#222;font:11pt/1.38 'DejaVu Serif',serif}
+header {display:flex;justify-content:space-between;align-items:baseline;color:#184453;border-bottom:1.3pt solid #184453;padding-bottom:5pt;font:9pt 'DejaVu Sans',sans-serif}
+h1 {font-size:23pt;line-height:1.12;letter-spacing:-.75pt;margin:17pt 0 7pt}
+.byline {margin:0 0 13pt;font-size:10.5pt}.byline span{margin-left:12pt;color:#51585b}
+h2 {font-size:14.5pt;color:#184453;margin:14pt 0 2pt}
+p {margin:4pt 0 7pt}
+.bounds {margin:6pt 0 7pt;padding:7pt 13pt;border-left:2pt solid #557580;background:#f5f7f7;font-size:12pt;font-variant-numeric:tabular-nums}
+.equation {text-align:center;font-size:13pt;margin:9pt 0}
+.foot {border-top:.5pt solid #a6b8bc;padding-top:7pt;margin-top:14pt;font:8.7pt 'DejaVu Sans',sans-serif}
+a {color:#184453;text-decoration:none}
+</style>
+<header><strong>ERDŐS PROBLEM 169</strong><span>Research supplement</span></header>
+<h1>Finite reciprocal sums and harmonic criteria</h1>
+<p class="byline">Darby Bailey McDonough <span>With AI assistance</span></p>
+<p>Let <i>f</i>(<i>k</i>) be the supremum of reciprocal sums over sets of positive integers containing no nonconstant <i>k</i>-term arithmetic progression. Write <i>W</i><sub>2</sub>(<i>k</i>) for the first interval length forcing such a progression in one class of every two-coloring. Erdős asks whether <i>f</i>(<i>k</i>)/log&nbsp;<i>W</i><sub>2</sub>(<i>k</i>) tends to infinity.</p>
+<h2>Finite lower bounds</h2>
+<div class="bounds"><i>f</i>(5) &gt; 7.87231684404014744721508264457042<br><i>f</i>(7) &gt; 13.49762145055698594722091100573884</div>
+<p>For five terms, all terms of a progression passing the low-radius filter share one residue. Giving each band of residues its own quotient filter improves 49 rows. For seven terms, alternative filters and digit boxes within the certified intervals improve the directed harmonic estimate on all 150 rows.</p>
+<h2>Growth of the reciprocal sum</h2>
+<p>Assuming Theorem 1.3 of Hu’s 2026 preprint and the project’s earlier digit and transfer lemmas, there is a constant <i>c</i><sub>γ</sub> &gt; 0 with <i>f</i>(<i>k</i>) ≥ <i>c</i><sub>γ</sub><i>k</i><sup>γ</sup> for all large <i>k</i>, for every fixed γ below</p>
+<div class="equation"><math><mi>Γ</mi><mo>=</mo><mn>2</mn><mo>+</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>+</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>3</mn></mrow><mi>∞</mi></munderover><mfrac><mn>1</mn><mrow><msup><mn>2</mn><mi>j</mi></msup><mo>(</mo><msup><mn>2</mn><mi>j</mi></msup><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>=</mo><mn>2.148361819</mn><mo>…</mo></math></div>
+<p>Finite degree choices give γ = 2.14836. Divergence would follow if log&nbsp;<i>W</i><sub>2</sub>(<i>k</i>) = <i>o</i>(<i>k</i><sup>γ</sup>) for one such exponent. The unrestricted comparison remains open.</p>
+<h2>A Fourier criterion for growing lengths</h2>
+<p>Choose a two-coloring of the critical interval with no monochromatic <i>k</i>-term progression. Write <i>C</i><sub>j</sub> for its normalized <i>j</i>th Fourier harmonic at a chosen frequency. If <i>C</i><sub>3</sub> and <i>C</i><sub>5</sub> tend to zero and lim inf |<i>C</i><sub>1</sub>| ≥ 0.320469524783, the project’s transfer gives lim inf <i>f</i>(<i>k</i>)/log&nbsp;<i>W</i><sub>2</sub>(<i>k</i>) ≥ 2 along that sequence. If every fixed higher odd harmonic tends to zero, the sufficient threshold falls to 0.3. Whether critical colorings realize these hypotheses as <i>k</i> grows remains open.</p>
+<div class="foot"><a href="https://github.com/darbybailey/open-math-agents/tree/main/erdos169-reciprocal-bounds/fourier-and-digit-estimates">Proofs, witnesses, and verification</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/2609.02478v1">Hu, Theorem 1.3</a> &nbsp; · &nbsp; <a href="https://www.erdosproblems.com/169">Problem statement</a></div>
+</html>

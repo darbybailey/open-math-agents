@@ -1,8 +1,8 @@
 # Open Math Agents
 
-**Darby Bailey McDonough’s work on Erdős Problem 169.** Exact finite constructions give **f(5) > 7.87231683104090173085835014590539** and **f(7) > 13.49762085894934543904430245639572**. The project also determines the least and greatest Fourier peaks among all 3,552 critical six-term colorings. An earlier manuscript derives **f(k) ≥ c k^2.1366** for sufficiently large k. The asymptotic question about f(k)/log W₂(k) remains open.
+**Darby Bailey McDonough’s work on Erdős Problem 169.** Exact finite constructions give **f(5) > 7.87231684404014744721508264457042** and **f(7) > 13.49762145055698594722091100573884**. A manuscript derives **f(k) ≫ k^2.14836** assuming Hu’s inverse Weyl estimate and the project’s earlier transfer lemmas. A Fourier criterion gives a factor of two under explicit harmonic hypotheses. The unrestricted limit of f(k)/log W₂(k) remains open.
 
-[Research note and verification files](erdos169-reciprocal-bounds/frontier/) · [Research note PDF](erdos169-reciprocal-bounds/frontier/paper/Erdos169_Research_Note.pdf) · [Standalone verification ZIP](erdos169-reciprocal-bounds/Erdos169_Finite_and_Fourier.zip) · [Earlier constructions](erdos169-reciprocal-bounds/bridge/) · [Lean lower bounds](erdos169-effective-lower-bounds/)
+[Current proofs and verification files](erdos169-reciprocal-bounds/fourier-and-digit-estimates/) · [Research supplement PDF](erdos169-reciprocal-bounds/fourier-and-digit-estimates/paper/Erdos169_Supplement.pdf) · [Standalone verification ZIP](erdos169-reciprocal-bounds/Erdos169_Fourier_and_Digit_Estimates.zip) · [Earlier research note and critical Fourier extrema](erdos169-reciprocal-bounds/frontier/) · [Earlier constructions](erdos169-reciprocal-bounds/bridge/) · [Lean lower bounds](erdos169-effective-lower-bounds/)
 
 **[lefttosolve.com](https://lefttosolve.com)**: every open math problem we could state exactly, as a Lean 4
 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.

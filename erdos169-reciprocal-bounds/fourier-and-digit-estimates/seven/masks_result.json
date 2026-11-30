@@ -1,0 +1,15 @@
+{
+  "stages": 150,
+  "alternatives_checked": 150,
+  "alternate_wins": 59,
+  "shapes_checked": 54,
+  "shape_wins": 48,
+  "rows_improved": 150,
+  "precision": 3072,
+  "head_digits": 92,
+  "method": "A",
+  "original_method_A": "13.49762085894934543904430245639572",
+  "scaled_gain": 5916076405081766085493431227462539465513233980975,
+  "gain_floor": "0.00000059160764050817660854934312",
+  "strict_floor": "13.49762145055698594722091100573884"
+}
