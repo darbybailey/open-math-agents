@@ -1,0 +1,2 @@
+PASS 480 states, 33 rounds, max scaled value 133516181
+sha256 of ordered numerators f864fbadbb1c147f89c0d35bdd230d8dbc7a593b2ed5fe00643f16a48b2d9095

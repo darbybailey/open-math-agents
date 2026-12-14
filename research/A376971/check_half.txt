@@ -1,0 +1,10 @@
+PASS 480 states from 560 doubled triples.
+Largest scaled numerator 133516181
+Minimum exact slack 314182125527828698721837130873232198586987/5000000000000000000000000000000000000000000000000000
+Upper bound per root 729
+Separation numerator 128603243
+Rejected removed state
+Rejected decreased numerator by one
+Rejected oversized numerator
+Rejected raised weight
+Rejected allowed grandparent shortcut

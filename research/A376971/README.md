@@ -4,6 +4,18 @@ Darby Bailey with OpenAI Codex · December 14, 2026
 
 This is a mathematical argument and a finite check for [Left to Solve](https://lefttosolve.com/p/oeis-a376971). It is unformalized. The full conjecture of Pontus von Brömssen in [OEIS A376971](https://oeis.org/A376971) remains open. This work uses the center-deletion observation in [desk note 1488273 by wzwzwz9394](https://lefttosolve.com/api/desk/board?problem=oeis-a376971&since=1488272). That note already proves strict inequalities at the two starting points and for every subsequent step of six.
 
+## Consecutive ratio limits
+
+[The pole argument](POLES.md) gives **six positive leading amplitudes and exponentially convergent consecutive ratios** in the unrestricted chamber. For the steps into residues 3 and 5 the limiting ratios are strictly below one. The last section lists four comparisons still needed to determine the other eventual signs. Finite thresholds would also require proof.
+
+The proof proceeds from the growth estimate below to [side bounds and concentration](SIDE.md), then insertion of recognizable separators. The half-grid estimate uses 480 local states. The second bound uses 24,444 states. The wider renewal check raises the proven lower bound for the strict-tail count to (14817/10000)^k / 8. The two earlier gap inequalities at 50+6k and 94+6k inherit this improvement. Use `python3 side.py`, `python3 wide.py`, `g++ -O3 -std=c++17 wide_flood.cpp -o wide_flood`, `./wide_flood wide.txt` and `python3 check_poles.py` in addition to the checks below.
+
+## Growth on the unrestricted chamber
+
+[The common growth rate](GROWTH.md) gives log a(n) = n log λ + O(n/log n) across all sizes. The same estimate holds for the positive gap a(n) − a(n+1) when n is 2 or 4 modulo 6. This argument needs no computed coefficients. [The half-grid certificate](HALF.md) shows that the component with half-integer centers has an exponentially smaller rate. These results leave the four other comparisons open.
+
+Use Python 3.12 with assertions enabled. Run `python3 check_growth.py` and `python3 check_deletion.py a376971_318.txt` for finite checks on the analytic argument. Run `python3 half.py` and `python3 check_half.py` for the separate 480-state certificate. The latter verifies the inequalities from sorted doubled coordinates and rejects five negative controls. Run `python3 renewal.py` for the lower bound used to compare rates.
+
 ## Two further results
 
 [Bounded width](STRIP.md) proves the comparison in all six residues and at every size from 62 onward for the subclass with second largest absolute coordinate at most 7/2. The largest coordinate can be arbitrarily large. The [three-track reduction](PREFIX.md) bounds the unmatched cases for a fixed exterior at 6k+1 without a width restriction. Both arguments leave the general problem open.

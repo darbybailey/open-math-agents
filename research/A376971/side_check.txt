@@ -1,0 +1,3 @@
+PASS 24444 states, 53536 placements, 350169 branches
+Largest scaled value 39416755446
+Separation numerator 1292982756416

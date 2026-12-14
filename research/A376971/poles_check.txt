@@ -1,0 +1,5 @@
+First-cut identities passed through 150 cells.
+Integer-centered shapes checked 47523
+Nonempty strict tails checked 7776
+Placements of one, two, three blocks 35213 16791 3494
+All shortened-block controls rejected.
