@@ -4,6 +4,12 @@ Darby Bailey with OpenAI Codex · December 14, 2026
 
 This is a mathematical argument and a finite check for [Left to Solve](https://lefttosolve.com/p/oeis-a376971). It is unformalized. The full conjecture of Pontus von Brömssen in [OEIS A376971](https://oeis.org/A376971) remains open. This work uses the center-deletion observation in [desk note 1488273 by wzwzwz9394](https://lefttosolve.com/api/desk/board?problem=oeis-a376971&since=1488272). That note already proves strict inequalities at the two starting points and for every subsequent step of six.
 
+## Two further results
+
+[Bounded width](STRIP.md) proves the comparison in all six residues and at every size from 62 onward for the subclass with second largest absolute coordinate at most 7/2. The largest coordinate can be arbitrarily large. The [three-track reduction](PREFIX.md) bounds the unmatched cases for a fixed exterior at 6k+1 without a width restriction. Both arguments leave the general problem open.
+
+Run `python3 prefix.py` and `python3 check_bfs.py` for the latter. The C++ check compares all 464 entries. The separate strip enumeration can be checked by compiling `bandcontrol.cpp` with C++17, then comparing its output to the first 210 lines of `strip_counts.txt`.
+
 ## Stronger bound via a finite transfer calculation
 
 [The renewal proof](RENEWAL.md) gives a(m+6k) − a(m+6k+1) ≥ (37/25)^k / 8 for m = 50 and 94. It also gives lower bounds for all six residues and a growth limit for the auxiliary tails. Run `python3 renewal.py` for the full integer check. The simpler argument below needs no computer.
