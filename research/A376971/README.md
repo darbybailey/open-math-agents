@@ -5,6 +5,9 @@ Darby Bailey with OpenAI Codex · December 14, 2026
 This is a mathematical argument and a finite check for [Left to Solve](https://lefttosolve.com/p/oeis-a376971). It is unformalized. The full conjecture of Pontus von Brömssen in [OEIS A376971](https://oeis.org/A376971) remains open. This work uses the center-deletion observation in [desk note 1488273 by wzwzwz9394](https://lefttosolve.com/api/desk/board?problem=oeis-a376971&since=1488272). That note already proves strict inequalities at the two starting points and for every subsequent step of six.
 
 ## Consecutive ratio limits
+ 
+[The conditional sign test](THRESHOLD.md) gives a sufficient inequality for the step into residue 1. The required lower bound on the generating function radius, ρ ≥ 0.656999, remains unproved.
+
 
 [The pole argument](POLES.md) gives **six positive leading amplitudes and exponentially convergent consecutive ratios** in the unrestricted chamber. For the steps into residues 3 and 5 the limiting ratios are strictly below one. The last section lists four comparisons still needed to determine the other eventual signs. Finite thresholds would also require proof.
 
